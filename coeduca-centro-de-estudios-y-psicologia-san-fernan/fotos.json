@@ -1,0 +1,30 @@
+[
+  {
+    "archivo": "foto1.jpg",
+    "width": 1280,
+    "height": 15,
+    "origen": "http://www.coeducacentro.com/IMAGES/linea-sobre-slide.jpg",
+    "verificacion": "URL original sin banco conocido; ancho comprobado"
+  },
+  {
+    "archivo": "foto2.jpg",
+    "width": 1280,
+    "height": 352,
+    "origen": "http://www.coeducacentro.com/data2/images/slide1.jpg",
+    "verificacion": "URL original sin banco conocido; ancho comprobado"
+  },
+  {
+    "archivo": "foto3.jpg",
+    "width": 1280,
+    "height": 352,
+    "origen": "http://www.coeducacentro.com/data2/images/slide2.jpg",
+    "verificacion": "URL original sin banco conocido; ancho comprobado"
+  },
+  {
+    "archivo": "foto4.jpg",
+    "width": 1280,
+    "height": 352,
+    "origen": "http://www.coeducacentro.com/data2/images/slide3.jpg",
+    "verificacion": "URL original sin banco conocido; ancho comprobado"
+  }
+]
